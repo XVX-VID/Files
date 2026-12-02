@@ -2236,4 +2236,16 @@ const FILES = [
     downloadUrl: "https://github.com/xjilbab-file/cdn/releases/download/v2026/Knkmtn.Brcnt.Brsm.Tnt.Jlbbs.Ckp.mp4",  // ganti dengan link asli
     countdown: 20
   },
+  {
+    id: "1yfd2of0wd",
+    name: "Ratu Tongkrongan Digarap Paksa Teman Cowoknya",
+    description: "Jika file tidak bisa terdownload, Silahkan hapus cache browser anda terlebih dahulu dan klik kembali tombol downloadnya!",
+    category: "IndoXvX Video",
+    size: "28.2 MB",
+    downloads: "03:02",
+    os: ".mp4",
+    filename: "Rt.Tngkrngn.Dgrp.Pks.Tmn.Cwkny.mp4",
+    downloadUrl: "https://github.com/indoxvx-file/cdn/releases/download/v2026/Rt.Tngkrngn.Dgrp.Pks.Tmn.Cwkny.mp4",  // ganti dengan link asli
+    countdown: 20
+  },
 ];

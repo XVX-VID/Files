@@ -2248,4 +2248,28 @@ const FILES = [
     downloadUrl: "https://github.com/indoxvx-file/cdn/releases/download/v2026/Rt.Tngkrngn.Dgrp.Pks.Tmn.Cwkny.mp4",  // ganti dengan link asli
     countdown: 20
   },
+  {
+    id: "58kldtdy0w",
+    name: "Berfantasi Liar Dengan Para Hijaber AI",
+    description: "Jika file tidak bisa terdownload, Silahkan hapus cache browser anda terlebih dahulu dan klik kembali tombol downloadnya!",
+    category: "xJilbab Video",
+    size: "106 MB",
+    downloads: "17:40",
+    os: ".mp4",
+    filename: "Brfnts.Lr.Dngn.Pr.Hjbr.AI.mp4",
+    downloadUrl: "https://github.com/xjilbab-file/cdn/releases/download/v2026/Brfnts.Lr.Dngn.Pr.Hjbr.AI.mp4",  // ganti dengan link asli
+    countdown: 20
+  },
+  {
+    id: "dgns75a9d0",
+    name: "Tante Semok Binal Berjilbab Colmek Dan Ngewe",
+    description: "Jika file tidak bisa terdownload, Silahkan hapus cache browser anda terlebih dahulu dan klik kembali tombol downloadnya!",
+    category: "xJilbab Video",
+    size: "29.7 MB",
+    downloads: "04:11",
+    os: ".mp4",
+    filename: "Tnt.Smk.Bnl.Brjlbb.Clmk.Dn.Ngw.mp4",
+    downloadUrl: "https://github.com/xjilbab-file/cdn/releases/download/v2026/Tnt.Smk.Bnl.Brjlbb.Clmk.Dn.Ngw.mp4",  // ganti dengan link asli
+    countdown: 20
+  },
 ];

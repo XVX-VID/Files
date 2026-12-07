@@ -2272,4 +2272,28 @@ const FILES = [
     downloadUrl: "https://github.com/xjilbab-file/cdn/releases/download/v2026/Tnt.Smk.Bnl.Brjlbb.Clmk.Dn.Ngw.mp4",  // ganti dengan link asli
     countdown: 20
   },
+  {
+    id: "mav9gkx4dg",
+    name: "Drama Jomok AI Pesugihan Seks Mbok Asih",
+    description: "Jika file tidak bisa terdownload, Silahkan hapus cache browser anda terlebih dahulu dan klik kembali tombol downloadnya!",
+    category: "IndoXvX Video",
+    size: "185 MB",
+    downloads: "30:48",
+    os: ".mp4",
+    filename: "Drm.Jmk.AI.Psghn.Sks.Mbk.Ash.mp4",
+    downloadUrl: "https://github.com/indoxvx-file/cdn/releases/download/v2026/Drm.Jmk.AI.Psghn.Sks.Mbk.Ash.mp4",  // ganti dengan link asli
+    countdown: 20
+  },
+  {
+    id: "3puu55uch1",
+    name: "Onty Binor Gemoy Bahenol Pemuas Syahwat",
+    description: "Jika file tidak bisa terdownload, Silahkan hapus cache browser anda terlebih dahulu dan klik kembali tombol downloadnya!",
+    category: "IndoXvX Video",
+    size: "105 MB",
+    downloads: "11:36",
+    os: ".mp4",
+    filename: "Onty.Bnr.Gmy.Bhnl.Pms.Syhwt.mp4",
+    downloadUrl: "https://github.com/indoxvx-file/cdn/releases/download/v2026/Onty.Bnr.Gmy.Bhnl.Pms.Syhwt.mp4",  // ganti dengan link asli
+    countdown: 20
+  },
 ];

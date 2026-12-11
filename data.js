@@ -2308,4 +2308,16 @@ const FILES = [
     downloadUrl: "https://github.com/xjilbab-file/cdn/releases/download/v2026/Skndl.Pns.Jks.Md.Ckp.Brjlbb.mp4",  // ganti dengan link asli
     countdown: 20
   },
+  {
+    id: "vh5fa5uhyk",
+    name: "Viral Salma Alea Bandung Bergetar",
+    description: "Jika file tidak bisa terdownload, Silahkan hapus cache browser anda terlebih dahulu dan klik kembali tombol downloadnya!",
+    category: "IndoXvX Video",
+    size: "83.6 MB",
+    downloads: "13:10",
+    os: ".mp4",
+    filename: "Vrl.Slm.Al.Bndng.Brgtr.mp4",
+    downloadUrl: "https://github.com/indoxvx-file/cdn/releases/download/v2026/Vrl.Slm.Al.Bndng.Brgtr.mp4",  // ganti dengan link asli
+    countdown: 20
+  },
 ];

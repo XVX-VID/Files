@@ -2296,4 +2296,16 @@ const FILES = [
     downloadUrl: "https://github.com/indoxvx-file/cdn/releases/download/v2026/Onty.Bnr.Gmy.Bhnl.Pms.Syhwt.mp4",  // ganti dengan link asli
     countdown: 20
   },
+  {
+    id: "ao1wo7to8v",
+    name: "Skandal Panas Jaksa Muda Cakep Berjilbab",
+    description: "Jika file tidak bisa terdownload, Silahkan hapus cache browser anda terlebih dahulu dan klik kembali tombol downloadnya!",
+    category: "xJilbab Video",
+    size: "39.3 MB",
+    downloads: "07:12",
+    os: ".mp4",
+    filename: "Skndl.Pns.Jks.Md.Ckp.Brjlbb.mp4",
+    downloadUrl: "https://github.com/xjilbab-file/cdn/releases/download/v2026/Skndl.Pns.Jks.Md.Ckp.Brjlbb.mp4",  // ganti dengan link asli
+    countdown: 20
+  },
 ];

@@ -2332,4 +2332,16 @@ const FILES = [
     downloadUrl: "https://github.com/xjilbab-file/cdn/releases/download/v2026/Ngnttn.Spp.Hjbr.St.Ngnp.Drmhny.mp4",  // ganti dengan link asli
     countdown: 20
   },
+  {
+    id: "jdd8opwz2z",
+    name: "Drama Jomok AI Hubungan Terlarang Bunda Tiri",
+    description: "Jika file tidak bisa terdownload, Silahkan hapus cache browser anda terlebih dahulu dan klik kembali tombol downloadnya!",
+    category: "IndoXvX Video",
+    size: "45.6 MB",
+    downloads: "07:15",
+    os: ".mp4",
+    filename: "Drm.Jmk.AI.Hbngn.Trlrng.Bnd.Tr.mp4",
+    downloadUrl: "https://github.com/indoxvx-file/cdn/releases/download/v2026/Drm.Jmk.AI.Hbngn.Trlrng.Bnd.Tr.mp4",  // ganti dengan link asli
+    countdown: 20
+  },
 ];

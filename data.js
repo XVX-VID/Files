@@ -2368,4 +2368,16 @@ const FILES = [
     downloadUrl: "https://github.com/xjilbab-file/cdn/releases/download/v2026/Djkn.Jnd.STW.Brjlbb.Ngntt.D.Aprtmnny.mp4",  // ganti dengan link asli
     countdown: 20
   },
+  {
+    id: "07tqhiqtw6",
+    name: "Inilah Nikmatnya Kalau Jadi Selingkuhan Binor Kesepian",
+    description: "Jika file tidak bisa terdownload, Silahkan hapus cache browser anda terlebih dahulu dan klik kembali tombol downloadnya!",
+    category: "IndoXvX Video",
+    size: "86.3 MB",
+    downloads: "11:19",
+    os: ".mp4",
+    filename: "Inlh.Nkmtny.Kl.Jd.Slngkhn.Bnr.Kspn.mp4",
+    downloadUrl: "https://github.com/indoxvx-file/cdn/releases/download/v2026/Inlh.Nkmtny.Kl.Jd.Slngkhn.Bnr.Kspn.mp4",  // ganti dengan link asli
+    countdown: 20
+  },
 ];

@@ -2380,4 +2380,16 @@ const FILES = [
     downloadUrl: "https://github.com/indoxvx-file/cdn/releases/download/v2026/Inlh.Nkmtny.Kl.Jd.Slngkhn.Bnr.Kspn.mp4",  // ganti dengan link asli
     countdown: 20
   },
+  {
+    id: "amsgospv3d",
+    name: "Check In Bareng Binor Jilbab STW Punel Dihotel",
+    description: "Jika file tidak bisa terdownload, Silahkan hapus cache browser anda terlebih dahulu dan klik kembali tombol downloadnya!",
+    category: "xJilbab Video",
+    size: "73.6 MB",
+    downloads: "04:24",
+    os: ".mp4",
+    filename: "Chck.In.Brng.Bnr.Jlbb.STW.Pnl.Dhtl.mp4",
+    downloadUrl: "https://github.com/xjilbab-file/cdn/releases/download/v2026/Chck.In.Brng.Bnr.Jlbb.STW.Pnl.Dhtl.mp4",  // ganti dengan link asli
+    countdown: 20
+  },
 ];

@@ -2392,4 +2392,16 @@ const FILES = [
     downloadUrl: "https://github.com/xjilbab-file/cdn/releases/download/v2026/Chck.In.Brng.Bnr.Jlbb.STW.Pnl.Dhtl.mp4",  // ganti dengan link asli
     countdown: 20
   },
+  {
+    id: "dl6d3mvt9s",
+    name: "Biduan Viral Di Grepe Gerombolan Penyawer",
+    description: "Jika file tidak bisa terdownload, Silahkan hapus cache browser anda terlebih dahulu dan klik kembali tombol downloadnya!",
+    category: "IndoXvX Video",
+    size: "32.1 MB",
+    downloads: "04:00",
+    os: ".mp4",
+    filename: "Bdn.Vrl.D.Grp.Grmbln.Pnywr.mp4",
+    downloadUrl: "https://github.com/indoxvx-file/cdn/releases/download/v2026/Bdn.Vrl.D.Grp.Grmbln.Pnywr.mp4",  // ganti dengan link asli
+    countdown: 20
+  },
 ];

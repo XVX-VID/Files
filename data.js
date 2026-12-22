@@ -2488,4 +2488,16 @@ const FILES = [
     downloadUrl: "https://github.com/xjilbab-file/cdn/releases/download/v2026/Hjbr.AI.Mmskn.Hsrt.Dsn.Cntk.Kspn.mp4",  // ganti dengan link asli
     countdown: 20
   },
+  {
+    id: "m2iloabtgy",
+    name: "Drama Jomok AI Bercinta Dengan Guru Pembimbing Kesepian",
+    description: "Jika file tidak bisa terdownload, Silahkan hapus cache browser anda terlebih dahulu dan klik kembali tombol downloadnya!",
+    category: "IndoXvX Video",
+    size: "96.4 MB",
+    downloads: "13:08",
+    os: ".mp4",
+    filename: "Drm.Jmk.AI.Brcnt.Dngn.Gr.Pmbmbng.Kspn.mp4",
+    downloadUrl: "https://github.com/indoxvx-file/cdn/releases/download/v2026/Drm.Jmk.AI.Brcnt.Dngn.Gr.Pmbmbng.Kspn.mp4",  // ganti dengan link asli
+    countdown: 20
+  },
 ];

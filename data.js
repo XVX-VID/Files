@@ -2512,4 +2512,16 @@ const FILES = [
     downloadUrl: "https://github.com/xjilbab-file/cdn/releases/download/v2026/Lbng.Pk.Hjbr.Clmk.Yng.Bgt.Mnwn.mp4",  // ganti dengan link asli
     countdown: 20
   },
+  {
+    id: "m2iloabtgy",
+    name: "Ibu Jaksa Diewong Seorang Pengusaha",
+    description: "Jika file tidak bisa terdownload, Silahkan hapus cache browser anda terlebih dahulu dan klik kembali tombol downloadnya!",
+    category: "IndoXvX Video",
+    size: "61 MB",
+    downloads: "04:49",
+    os: ".mp4",
+    filename: "Ib.Jks.Dwng.Srng.Pngsh.mp4",
+    downloadUrl: "https://github.com/indoxvx-file/cdn/releases/download/v2026/Ib.Jks.Dwng.Srng.Pngsh.mp4",  // ganti dengan link asli
+    countdown: 20
+  },
 ];

@@ -2536,4 +2536,16 @@ const FILES = [
     downloadUrl: "https://github.com/xjilbab-file/cdn/releases/download/v2026/Hjb.Ai.Mmh.Bnl.Dgrp.Tmn.Sklh.Ankny.mp4",  // ganti dengan link asli
     countdown: 20
   },
+  {
+    id: "iv1qpgmjai",
+    name: "Andini Permata Colmek Solo Saat Adiknya Gak Ada",
+    description: "Jika file tidak bisa terdownload, Silahkan hapus cache browser anda terlebih dahulu dan klik kembali tombol downloadnya!",
+    category: "IndoXvX Video",
+    size: "170 MB",
+    downloads: "25:51",
+    os: ".mp4",
+    filename: "Andn.Prmt.Clmk.Sl.St.Adkny.Gk.Ad.mp4",
+    downloadUrl: "https://github.com/indoxvx-file/cdn/releases/download/v2026/Andn.Prmt.Clmk.Sl.St.Adkny.Gk.Ad.mp4",  // ganti dengan link asli
+    countdown: 20
+  },
 ];

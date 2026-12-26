@@ -2572,4 +2572,16 @@ const FILES = [
     downloadUrl: "https://github.com/indoxvx-file/cdn/releases/download/v2026/Dspt.Vrl.Bd.Sntl.Nnn.Gd.Yng.Adh.mp4",  // ganti dengan link asli
     countdown: 20
   },
+  {
+    id: "273dhbsdzo",
+    name: "Mertua Garap Menantu Sangean Buatan AI",
+    description: "Jika file tidak bisa terdownload, Silahkan hapus cache browser anda terlebih dahulu dan klik kembali tombol downloadnya!",
+    category: "IndoXvX Video",
+    size: "74.7 MB",
+    downloads: "09:44",
+    os: ".mp4",
+    filename: "Mrt.Grp.Mnnt.Sngn.Btn.AI.mp4",
+    downloadUrl: "https://github.com/indoxvx-file/cdn/releases/download/v2026/Mrt.Grp.Mnnt.Sngn.Btn.AI.mp4",  // ganti dengan link asli
+    countdown: 20
+  },
 ];

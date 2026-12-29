@@ -2620,4 +2620,16 @@ const FILES = [
     downloadUrl: "https://github.com/xjilbab-file/cdn/releases/download/v2026/Tc.Jlbbr.Brmbt.Prng.Mkny.Sqrt.mp4",  // ganti dengan link asli
     countdown: 20
   },
+  {
+    id: "2gzzw6v49b",
+    name: "Viral Di Twitter Ngewe Di Puncak Gunung",
+    description: "Jika file tidak bisa terdownload, Silahkan hapus cache browser anda terlebih dahulu dan klik kembali tombol downloadnya!",
+    category: "IndoXvX Video",
+    size: "38.3 MB",
+    downloads: "04:03",
+    os: ".mp4",
+    filename: "Vrl.D.Twttr.Ngw.D.Pnck.Gnng.mp4",
+    downloadUrl: "https://github.com/indoxvx-file/cdn/releases/download/v2026/Vrl.D.Twttr.Ngw.D.Pnck.Gnng.mp4",  // ganti dengan link asli
+    countdown: 20
+  },
 ];

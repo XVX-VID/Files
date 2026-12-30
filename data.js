@@ -2632,4 +2632,16 @@ const FILES = [
     downloadUrl: "https://github.com/indoxvx-file/cdn/releases/download/v2026/Vrl.D.Twttr.Ngw.D.Pnck.Gnng.mp4",  // ganti dengan link asli
     countdown: 20
   },
+  {
+    id: "xzu4nurvng",
+    name: "Malam Tahun Baru Check-In Hotel Sama Ayang",
+    description: "Jika file tidak bisa terdownload, Silahkan hapus cache browser anda terlebih dahulu dan klik kembali tombol downloadnya!",
+    category: "IndoXvX Video",
+    size: "43.3 MB",
+    downloads: "03:00",
+    os: ".mp4",
+    filename: "Mlm.Thn.Br.Chck-In.Htl.Sm.Ayng.mp4",
+    downloadUrl: "https://github.com/indoxvx-file/cdn/releases/download/v2026/Mlm.Thn.Br.Chck-In.Htl.Sm.Ayng.mp4",  // ganti dengan link asli
+    countdown: 20
+  },
 ];
